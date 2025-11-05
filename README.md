@@ -1,5 +1,4 @@
-
-# 🧠 Sistema de Reconhecimento Facial com **Dlib**
+# 🧠 Sistema de Reconhecimento Facial com **Dlib**: ArticEye
 
 Este projeto implementa um sistema completo de **reconhecimento facial** utilizando a biblioteca **Dlib**.
 O sistema é dividido em **três módulos principais**, cada um com uma função específica no pipeline de criação, teste e execução do reconhecimento.
@@ -8,9 +7,8 @@ O sistema é dividido em **três módulos principais**, cada um com uma função
 
 ## 📁 Estrutura do Projeto
 
-📂 **projeto_reconhecimento_facial/**
-
 ```
+📂 projeto_reconhecimento_facial/
 ├── create_embedding.py      # Geração do dataset e extração dos embeddings faciais
 ├── reconhecimento.py        # Sistema principal de reconhecimento e alertas
 ├── teste_acuracia.py        # Testes de acurácia e análise de desempenho
@@ -159,3 +157,5 @@ Apesar do impacto no desempenho, o sistema mostra-se mais confiável e adaptáve
 
 Projeto desenvolvido por **Euclides Neto** e equipe.
 Sistema criado com foco em **segurança**, **eficiência** e **conformidade com a NR-36**.
+
+---
