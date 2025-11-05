@@ -1,0 +1,22 @@
+2025-11-03 20:34:46 - Euclides Neto: ENTRADA
+2025-11-03 20:36:08 - Euclides Neto: SAÍDA (Total: 82.66s)
+2025-11-03 20:38:06 - Euclides Neto: ENTRADA
+2025-11-03 20:41:15 - Euclides Neto: ENTRADA
+2025-11-03 20:43:55 - Euclides Neto: ENTRADA
+2025-11-03 20:44:55 - Euclides Neto:  EXCEDENDO TEMPO (60s)
+2025-11-03 20:45:00 - Euclides Neto:  EXCEDENDO TEMPO (65s)
+2025-11-03 20:45:06 - Euclides Neto:  EXCEDENDO TEMPO (70s)
+2025-11-03 20:57:47 - Eduardo Henrique: ENTRADA
+2025-11-03 20:58:46 - Eduardo Henrique:  EXCEDENDO TEMPO (60s)
+2025-11-03 20:58:53 - Eduardo Henrique:  EXCEDENDO TEMPO (66s)
+2025-11-03 20:58:59 - Eduardo Henrique:  EXCEDENDO TEMPO (71s)
+2025-11-03 20:59:06 - Eduardo Henrique:  EXCEDENDO TEMPO (77s)
+2025-11-03 20:59:09 - Eduardo Henrique: SAÍDA (Total: 82.12s)
+2025-11-03 21:02:34 - Eduardo Henrique: ENTRADA
+2025-11-03 21:03:08 - Eduardo Henrique: SAÍDA (Total: 33.83s)
+2025-11-03 21:03:19 - Eduardo Henrique: ENTRADA
+2025-11-04 13:28:20 - Euclides Neto: ENTRADA
+2025-11-04 13:29:37 - Euclides Neto: SAÍDA (Total: 76.87s)
+2025-11-04 13:30:00 - Euclides Neto: ENTRADA
+2025-11-04 13:31:01 - Euclides Neto:  EXCEDENDO TEMPO (60s)
+2025-11-04 13:31:05 - Euclides Neto:  EXCEDENDO TEMPO (65s)
