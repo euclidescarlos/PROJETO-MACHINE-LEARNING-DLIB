@@ -155,7 +155,7 @@ Apesar do impacto no desempenho, o sistema mostra-se mais confiável e adaptáve
 
 ### ✍️ Autores
 
-Projeto desenvolvido por **Euclides Neto** e equipe.
+Projeto desenvolvido por **Euclides Neto, Eduardo Henrique, Gabriel Teixeira, Samara Jovino, Klebson Apolinário e Angelo Vinícios**.
 Sistema criado com foco em **segurança**, **eficiência** e **conformidade com a NR-36**.
 
 ---
